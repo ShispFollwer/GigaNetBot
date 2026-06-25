@@ -1,0 +1,28 @@
+# Скомпилированные файлы
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Логи
+*.log
+logs/
+
+# Файлы БД
+data/
+*.db
+*.mv.db
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# Maven
+.mvn/
+dependency-reduced-pom.xml
